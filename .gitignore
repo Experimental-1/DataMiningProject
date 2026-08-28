@@ -1,0 +1,13 @@
+data/raw/images/
+data/raw/image_metadata.csv
+data/warehouse.db
+ملاحظاتي
+output/
+__pycache__/
+*.pyc
+.venv/
+.conda-env/
+.tmp/
+tmp/
+.env
+.env.*

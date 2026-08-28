@@ -1,0 +1,25 @@
+ conda create --prefix .\.conda-env python=3.12 -y
+  conda activate .\.conda-env
+  python -m pip install -r requirements.txt
+  python -m streamlit run dashboard\app.py
+  
+  The dashboard should open automatically at:
+
+  http://localhost:8501
+
+  If conda activate gives an initialization error, run this once:
+
+  conda init powershell
+
+  Then close and reopen PowerShell before repeating the commands.
+
+  To run it again later:
+
+  cd "C:\Users\laith\Desktop\LaithStuff\Projects\DataMiningProject\teamProject\project370\370\olist-commerce-
+  intelligence"
+  conda activate .\.conda-env
+  python -m streamlit run dashboard\app.py
+
+  Stop the dashboard with Ctrl+C, then deactivate the environment with:
+
+  conda deactivate
